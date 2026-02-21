@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Quản lý Sinh viên</title>
+    <link rel="stylesheet" href="hoc.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Giao diện quản lý sinh viên</h1>
+        <div style="margin-left: auto">
+          <small class="muted">Kết nối trực tiếp SQL Server</small>
+        </div>
+      </header>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Thêm / Cập nhật sinh viên</h3>
+          <form id="studentForm">
+            <label>Mã số sinh viên (MSSV)</label>
+            <input
+              id="stu_id"
+              required
+              type="number"
+              placeholder="Ví dụ: 20250001"
+            />
+
+            <label>Tên sinh viên</label>
+            <input
+              id="stu_name"
+              required
+              type="text"
+              placeholder="Nguyễn Văn A"
+            />
+
+            <label>Ngày sinh</label>
+            <input id="stu_dob" type="date" />
+
+            <label>Nơi sinh</label>
+            <input id="stu_address" type="text" />
+
+            <div class="row">
+              <div>
+                <label>Ngành</label>
+                <input id="stu_sector" type="text" />
+              </div>
+              <div>
+                <label>Chuyên ngành</label>
+                <input id="stu_major" type="text" />
+              </div>
+            </div>
+
+            <div class="row">
+              <div>
+                <label>Niên khóa</label>
+                <input id="stu_year" type="number" />
+              </div>
+              <div>
+                <label>GPA (0.0 - 4.0)</label>
+                <input id="stu_gpa" type="number" step="0.01" min="0" max="4" />
+              </div>
+            </div>
+
+            <div class="row" style="margin-top: 8px">
+              <div>
+                <label>Giới tính</label>
+                <select id="stu_gender">
+                  <option>Nam</option>
+                  <option>Nữ</option>
+                  <option>Khác</option>
+                </select>
+              </div>
+              <div style="display: flex; align-items: end">
+                <button id="btnAddStudent" type="submit">Lưu sinh viên</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Tìm / Xem / Xóa (Đang nâng cấp)</h3>
+          <div class="list card viewer-box">
+            <pre id="viewer">Tính năng đang được kết nối với SQL...</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="hoc.js"></script>
+  </body>
+</html>

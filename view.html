@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <title>Danh sách Sinh viên</title>
+    <link rel="stylesheet" href="hoc.css" />
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        background: rgba(255, 255, 255, 0.02);
+      }
+      th,
+      td {
+        padding: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        text-align: left;
+      }
+      th {
+        background: var(--accent);
+        color: #042a2f;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Danh sách sinh viên hệ thống</h1>
+        <button onclick="location.href = 'index.html'">Trở lại Thêm mới</button>
+      </header>
+      <div class="card full" style="overflow-x: auto">
+        <table>
+          <thead>
+            <tr>
+              <th>MSSV</th>
+              <th>Họ Tên</th>
+              <th>Ngày Sinh</th>
+              <th>Quê Quán</th>
+              <th>Ngành</th>
+              <th>Chuyên Ngành</th>
+              <th>Niên Khóa</th>
+              <th>GPA</th>
+              <th>Giới Tính</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </div>
+    <script src="view.js"></script>
+  </body>
+</html>
